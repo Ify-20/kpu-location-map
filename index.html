@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>KPU Surrey Library Distance Map</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>KPU Surrey Library Distance Map</h1>
+
+  <p id="status">Click the button to get your current location.</p>
+  <p id="distance"></p>
+
+  <button onclick="getLocation()">Show My Location</button>
+
+  <div id="map"></div>
+
+  <script src="script.js"></script>
+
+  <!-- Replace YOUR_API_KEY with your Google Maps API key -->
+  <script async
+    src="https://maps.googleapis.com/maps/api/js?key= AIzaSyCIubVDHArlX08vLksIk3VehmVm6gi4WBY&callback=initMap">
+  </script>
+</body>
+</html>
